@@ -12,11 +12,16 @@ let roll = (diceEl, state) => {
    * Check for rolled 1
    */
   if (_dice !== 1) {
-    state.currentScore = state.currentScore + _dice
+    console.log('Active Player: ', state.activePlayer)
+    state.currentScore += _dice
     console.log(state.currentScore)
-    document.querySelector('#current--0').textContent = state.currentScore
+    document.querySelector(`#current--${state.activePlayer}`).textContent = state.currentScore
   } else {
-    // Switch to next player
+    state.currentScore = 0
+    document.querySelector(`#current--${state.activePlayer}`).textContent = state.currentScore
+    document.querySelector('.player--0').classList.toggle('player--active')
+    document.querySelector('.player--1').classList.toggle('player--active')
+    state.activePlayer = state.activePlayer === 0 ? 1 : 0
   }
 }
 
