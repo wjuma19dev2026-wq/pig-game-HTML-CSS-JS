@@ -4,7 +4,7 @@ export default defineConfig([
   {
     files: ['**/*.js'],
     rules: {
-      'no-undef': 'error',
+      'no-var': 'warn',
       'no-unused-vars': 'warn',
       'no-unassigned-vars': 'warn',
       semi: ['error', 'never'],

@@ -1,0 +1,23 @@
+.animated__fadeOut {
+  -webkit-transition: opacity 1s ease-out; /* Transición para WebKit */
+  -moz-transition: opacity 1s ease-out; /* Transición para Firefox */
+  -o-transition: opacity 1s ease-out; /* Transición para Opera */
+  transition: opacity 1s ease-out; /* Transición estándar */
+  opacity: 1; /* Opacidad inicial */
+}
+
+.animated__fadeOut.animated {
+  opacity: 0; /* Opacidad para el estado de desvanecimiento */
+}
+
+.animated__fadeIn {
+  opacity: 0;
+  -webkit-transition: opacity 1s ease-in; /* Transición para WebKit */
+  -moz-transition: opacity 1s ease-in; /* Transición para Firefox */
+  -o-transition: opacity 1s ease-in; /* Transición para Opera */
+  transition: opacity 1s ease-in; /* Transición estándar */
+}
+
+.animated.animated__fadeIn {
+  opacity: 1;
+}
